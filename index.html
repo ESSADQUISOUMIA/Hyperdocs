@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Soumia Essadqui – Hyperdoc</title>
+<meta name="claude:search" content="Interactive hyperdoc-style resume of a final-year engineering student in Data Science and AI. Rich purple background, cream cards with black borders and colorful icons, neo-brutalist style. Click a card to open profile, education, experience, projects, skills, certifications, or jump to LinkedIn, GitHub and email.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2720%27 fill=%27%236a2bd8%27/%3E%3Ctext x=%2750%27 y=%2772%27 font-size=%2770%27 text-anchor=%27middle%27 fill=%27%23ffd93d%27 font-family=%27Arial Black%27%3ES%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#6a2bd8;--g1:#9b5cff;--g2:#4a1aa8;--cream:#fffbe0;--ink:#111;--yellow:#ffd93d;--red:#ff6b57;--cyan:#5ccfff;--purple:#c7b8ff;--pink:#f7aedb;--orange:#ff8a4c;--mut:#4a4a3a;--hero:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#3d1585;--g1:#6a2bd8;--g2:#24094f}}
+:root[data-theme="dark"]{--bg:#3d1585;--g1:#6a2bd8;--g2:#24094f}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:Archivo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.5;min-height:100vh;
+background:radial-gradient(900px 500px at 10% 0%,var(--g1),transparent 60%),radial-gradient(800px 600px at 100% 100%,var(--g2),transparent 60%),var(--bg);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 18px 56px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:32px;align-items:center}
+.hero{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.pill{border:2px solid var(--ink);border-radius:999px;font-family:"Archivo Black",Impact,sans-serif;text-transform:uppercase;color:var(--red);-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;line-height:1}
+.p1{background:var(--yellow);font-size:clamp(30px,5.4vw,58px);padding:.55em 1em;transform:rotate(-4deg);box-shadow:5px 5px 0 var(--ink);animation:wob 5s ease-in-out infinite}
+.p2{background:var(--cream);font-size:clamp(22px,3.6vw,36px);padding:.5em 1em;transform:rotate(3deg);margin-left:12%;box-shadow:4px 4px 0 var(--ink)}
+@keyframes wob{50%{transform:rotate(-2deg) translateY(-4px)}}
+.name{font-weight:700;font-size:clamp(28px,5vw,46px);line-height:1.1;margin:6px 0 0;text-transform:uppercase;color:var(--hero)}
+.name mark{background:var(--yellow);color:var(--ink);padding:0 .18em}
+.sub{font-weight:600;font-size:16px;margin:0;max-width:36ch;color:var(--hero)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}
+.card{all:unset;box-sizing:border-box;display:flex;align-items:stretch;cursor:pointer;min-height:72px;background:var(--cream);border:2px solid var(--ink);border-radius:6px;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s;text-decoration:none;color:var(--ink)}
+.card:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.card:active,.card.on{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.card:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.ico{flex:none;width:68px;display:grid;place-items:center;border-right:2px solid var(--ink)}
+.ico svg{width:34px;height:34px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lab{flex:1;display:grid;place-items:center;text-align:center;padding:8px 10px;font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(15px,1.8vw,20px);line-height:1.15}
+.c1{background:var(--cyan)}.c2{background:var(--purple)}.c3{background:var(--pink)}.c4{background:var(--orange)}.c5{background:var(--yellow)}.c6{background:#8fe3a8}
+.panel{margin-top:40px;background:var(--cream);border:2px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink);overflow:hidden;animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.ph{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:2px solid var(--ink)}
+.ph .ico{width:46px;height:46px;border:2px solid var(--ink);border-radius:6px}
+.ph .ico svg{width:26px;height:26px}
+.ph h2{font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(20px,3vw,28px);margin:0;text-transform:uppercase}
+.pb{padding:20px 22px 24px}
+.item{padding:14px 0;border-top:2px dashed var(--ink)}
+.item:first-child{border-top:0;padding-top:0}
+.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.row b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:17px}
+.date{font-weight:700;font-size:13px;background:var(--yellow);border:2px solid var(--ink);border-radius:999px;padding:2px 10px}
+.it{font-style:italic;color:var(--mut);margin:2px 0 6px}
+.pb p{margin:6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-weight:700;font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:4px 12px;background:var(--cyan)}
+.chips span:nth-child(4n+2){background:var(--pink)}.chips span:nth-child(4n+3){background:var(--orange)}.chips span:nth-child(4n){background:var(--purple)}
+.sk{display:grid;grid-template-columns:200px 1fr;gap:6px 16px;padding:10px 0;border-top:2px dashed var(--ink)}
+.sk:first-child{border-top:0}
+.sk b{font-family:"Archivo Black",Impact,sans-serif;font-weight:400}
+.ct{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.ct a{color:var(--ink);font-weight:700;background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:6px 14px;text-decoration:none;box-shadow:3px 3px 0 var(--ink)}
+.ct a:hover{background:var(--yellow)}
+footer{text-align:center;margin-top:34px;font-weight:700;color:var(--hero)}
+@media(max-width:860px){.top{grid-template-columns:1fr;gap:28px}.p2{margin-left:6%}}
+@media(max-width:440px){.grid{gap:16px 14px}.ico{width:54px}.ico svg{width:28px;height:28px}.lab{font-size:14px;padding:6px}.sk{grid-template-columns:1fr}.pb{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+<header class="hero">
+<div class="pill p1">Data Science &amp; AI</div>
+<div class="pill p2">Internship 2027</div>
+<h1 class="name"><mark>Soumia</mark> Essadqui</h1>
+<p class="sub">Engineering student in Data Science &amp; Artificial Intelligence. Seeking an end-of-studies internship (PFE) starting February 2027.</p>
+</header>
+
+<nav class="grid" id="nav" aria-label="Sections">
+<button class="card" data-k="profile"><span class="ico c1"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><span class="lab">Profile</span></button>
+<button class="card" data-k="education"><span class="ico c2"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></span><span class="lab">Education</span></button>
+<button class="card" data-k="experience"><span class="ico c3"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg></span><span class="lab">Experience</span></button>
+<button class="card" data-k="projects"><span class="ico c4"><svg viewBox="0 0 24 24"><path d="M5 15c-1.5 1-2 4-2 6 2 0 5-.5 6-2M12 15l-3-3a22 22 0 015-9c3-1 6-1 7-1 0 1 0 4-1 7a22 22 0 01-8 6z"/><circle cx="15" cy="9" r="1.5"/></svg></span><span class="lab">Projects</span></button>
+<button class="card" data-k="skills"><span class="ico c5"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 005.4 5.4L21 12.6 12.6 21a2.8 2.8 0 01-4-4L16.9 8.7z"/><path d="M14.7 6.3L17 4l3 3-2.3 2.3"/></svg></span><span class="lab">Skills</span></button>
+<button class="card" data-k="certs"><span class="ico c6"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg></span><span class="lab">Certifications</span></button>
+<button class="card" data-k="activities"><span class="ico c1"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4.5a3.5 3.5 0 010 7M18 14.5c2.5.5 4 2.5 4 5.5"/></svg></span><span class="lab">Activities &amp; languages</span></button>
+<a class="card" href="https://www.linkedin.com/in/soumia-essadqui-94471b328/" target="_blank" rel="noopener"><span class="ico c4"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.01M12 17v-6M12 13c0-2 1.5-2.5 2.5-2.5S17 11 17 13v4"/></svg></span><span class="lab">LinkedIn</span></a>
+<a class="card" href="https://github.com/ESSADQUISOUMIA" target="_blank" rel="noopener"><span class="ico c2"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><span class="lab">GitHub</span></a>
+<a class="card" href="mailto:somya.sadiki2004@gmail.com"><span class="ico c3"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></span><span class="lab">Email</span></a>
+</nav>
+</div>
+
+<section class="panel" id="panel" aria-live="polite" tabindex="-1">
+<div class="ph" id="ph"></div>
+<div class="pb" id="pb"></div>
+</section>
+
+<footer>Soumia Essadqui · Morocco · +212 7 14 24 17 81</footer>
+</div>
+
+<template id="t-profile"><p>Final-year Software Engineering student specializing in <b>Data Science, Machine Learning and Generative AI</b>. Experienced in anomaly detection, RAG/LLM and deploying models to production (FastAPI, Docker).</p><p>I want to put my modeling and MLOps skills to work on AI solutions that are reliable, measurable and ready for industrial use.</p>
+<div class="ct"><a href="mailto:somya.sadiki2004@gmail.com">somya.sadiki2004@gmail.com</a><a href="tel:+212714241781">+212 7 14 24 17 81</a></div></template>
+
+<template id="t-education"><div class="item"><div class="row"><b>ENSET Mohammedia – Hassan II University of Casablanca</b><span class="date">2024 – 2027</span></div><div class="it">Engineering degree in Software Engineering and Distributed Information Systems</div></div>
+<div class="item"><div class="row"><b>Ibn Timiya Center, Marrakech</b><span class="date">2022 – 2024</span></div><div class="it">Preparatory classes for the Grandes Écoles (CPGE) – PSI track</div></div></template>
+
+<template id="t-experience"><div class="item"><div class="row"><b>Hightech Payment Systems (HPS)</b><span class="date">2026</span></div><div class="it">Data Science and Artificial Intelligence Intern · Casablanca, Morocco</div>
+<p>Designed a platform for <b>behavioral anomaly detection</b> in privileged sessions from log data, combining supervised and unsupervised ML models.</p><p>Handled data preparation, feature engineering and model evaluation.</p></div>
+<div class="item"><div class="row"><b>OCP Group</b><span class="date">June – July 2025</span></div><div class="it">Full-Stack Developer Intern · El Jadida, Morocco</div>
+<p>Built an internship management web platform that centralizes documents and communication between interns, supervisors and administrators.</p></div></template>
+
+<template id="t-projects"><div class="item"><div class="row"><b>FinPulse – Financial Intelligence Platform</b><span class="date">2026</span></div>
+<p>Analyzed financial reports and market data with AI techniques to detect inconsistencies and produce actionable indicators.</p><div class="chips"><span>Python</span><span>AI</span><span>Data analysis</span><span>Angular</span></div></div>
+<div class="item"><div class="row"><b>Enerassist – Industrial AI Assistant (RAG)</b><span class="date">2026</span></div>
+<p>Designed a <b>RAG</b> pipeline (chunking, embeddings, vector search, generation) to query technical documents and help diagnose industrial problems.</p><div class="chips"><span>Python</span><span>FastAPI</span><span>LangChain</span><span>Mistral AI</span><span>Qdrant</span></div></div>
+<div class="item"><div class="row"><b>Hotel Booking Cancellation Prediction</b><span class="date">2025</span></div>
+<p>Carried out exploratory analysis and built a classification model to predict cancellations, deployed through a Flask API.</p><div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Flask</span></div></div></template>
+
+<template id="t-skills"><div class="sk"><b>Data &amp; Programming</b><span>Python, Java, advanced SQL, exploratory analysis, data cleaning and preparation</span></div>
+<div class="sk"><b>Machine Learning</b><span>Scikit-learn, supervised and unsupervised learning, classification, anomaly detection, feature engineering, cross-validation, model evaluation, statistics</span></div>
+<div class="sk"><b>Deep Learning &amp; NLP</b><span>TensorFlow, Keras, NLP, embeddings</span></div>
+<div class="sk"><b>Generative AI</b><span>LLM, RAG, LangChain, vector database (Qdrant), prompt engineering</span></div>
+<div class="sk"><b>MLOps &amp; Deployment</b><span>FastAPI, Flask, Docker, Git, GitHub, scoring APIs</span></div>
+<div class="sk"><b>Databases</b><span>MySQL, MongoDB, Redis</span></div>
+<div class="sk"><b>Visualization</b><span>Power BI</span></div>
+<div class="sk"><b>Soft skills</b><span>Rigor, curiosity, analytical thinking, adaptability, teamwork, problem solving</span></div></template>
+
+<template id="t-certs"><div class="chips" style="margin-top:0"><span>Oracle AI Foundations – Oracle</span><span>Python Essentials 1 &amp; 2 – Cisco</span><span>Advanced SQL – 365 Data Science</span><span>Linux Essentials – Cisco</span><span>GitHub Foundations – GitHub</span></div></template>
+
+<template id="t-activities"><div class="item"><div class="row"><b>Google Developer Groups on Campus – ENSET Mohammedia</b><span class="date">Sept. 2025 – Present</span></div><div class="it">General Secretary</div></div>
+<div class="item"><div class="row"><b>Languages</b></div><div class="chips"><span>Arabic</span><span>French</span><span>English</span></div></div></template>
+
+<script>
+(function(){
+var meta={profile:["Profile","c1"],education:["Education","c2"],experience:["Experience","c3"],projects:["Projects","c4"],skills:["Skills","c5"],certs:["Certifications","c6"],activities:["Activities & languages","c1"]};
+var cards=document.querySelectorAll("button.card");
+function show(k,scroll){
+  if(!meta[k])k="profile";
+  var t=document.getElementById("t-"+k);
+  var pb=document.getElementById("pb");
+  pb.innerHTML="";
+  pb.appendChild(t.content.cloneNode(true));
+  var src=document.querySelector('button.card[data-k="'+k+'"] .ico');
+  document.getElementById("ph").innerHTML='<span class="ico '+meta[k][1]+'">'+src.innerHTML+'</span><h2></h2>';
+  document.querySelector("#ph h2").textContent=meta[k][0];
+  cards.forEach(function(c){c.classList.toggle("on",c.dataset.k===k)});
+  var p=document.getElementById("panel");p.style.animation="none";void p.offsetWidth;p.style.animation="";
+  if(scroll)p.scrollIntoView({behavior:"smooth",block:"start"});
+}
+cards.forEach(function(c){c.addEventListener("click",function(){
+  try{history.replaceState(null,"","#"+c.dataset.k)}catch(e){}
+  show(c.dataset.k,window.innerWidth<860);
+})});
+window.addEventListener("hashchange",function(){show(location.hash.slice(1),false)});
+show(location.hash.slice(1),false);
+})();
+</script>
+</body>
+</html>
